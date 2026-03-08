@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Créer convoi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-staff="true">
+<header><h2>Créer convoi</h2></header>
+<div class="container">
+
+<form id="convoyForm" class="card">
+<input id="depart" placeholder="Ville départ">
+<input id="arrivee" placeholder="Ville arrivée">
+<input id="entrepriseDepart" placeholder="Entreprise départ">
+<input id="entrepriseArrivee" placeholder="Entreprise arrivée">
+<input id="date" placeholder="Date">
+<input id="heure" placeholder="Heure">
+<select id="serveur">
+<option>SIMU1</option>
+<option>SIMU2</option>
+<option>ProMod</option>
+<option>ProMod Arcade</option>
+<option>Autre</option>
+</select>
+<input type="file" id="image">
+<button class="btn-blue">Créer</button>
+</form>
+
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+
+body{margin:0;font-family:Arial;background:#0b1320;color:white}
+header{background:#111a2e;padding:15px 30px;display:flex;align-items:center;justify-content:space-between}
+header img{height:40px}
+nav a{color:white;margin-right:10px;text-decoration:none;padding:10px 15px;background:#1f2d4d;border-radius:10px;font-weight:bold}
+nav a:hover{background:#27ae60}
+.container{max-width:1200px;margin:auto;padding:30px}
+.card{background:#17223b;padding:20px;border-radius:15px;margin-bottom:20px}
+input,select,textarea{width:100%;padding:10px;margin-bottom:10px;border-radius:8px;border:none}
+button{padding:10px 15px;border:none;border-radius:10px;font-weight:bold;cursor:pointer}
+.btn-green{background:#27ae60;color:white}
+.btn-red{background:#e74c3c;color:white}
+.btn-blue{background:#3498db;color:white}
+.map{width:100%;height:600px;border:none;border-radius:15px}
+.shop-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:10px}
+.shop-item{background:#1b2b4b;padding:10px;border-radius:10px;text-align:center}
